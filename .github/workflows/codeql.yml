@@ -11,7 +11,7 @@ on:
 
 jobs:
   analyze:
-    if: github.repository != 'origadmin/-go-project-template'
+    if: github.repository != 'origadmin/go-project-template'
     name: Analyze
     runs-on: ubuntu-latest
     permissions:
@@ -50,7 +50,7 @@ jobs:
         category: "/language:${{matrix.language}}/repo:${{ github.repository }}@${{ github.sha }}"
 
   gosec:
-    if: github.repository != 'origadmin/-go-project-template'
+    if: github.repository != 'origadmin/go-project-template'
     name: Run GoSec
     runs-on: ubuntu-latest
     steps:

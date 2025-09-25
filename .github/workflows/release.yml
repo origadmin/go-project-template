@@ -19,7 +19,7 @@ env:
 
 jobs:
   goreleaser:
-    if: github.repository != 'origadmin/-go-project-template'
+    if: github.repository != 'origadmin/go-project-template'
     name: Create Release
     runs-on: ubuntu-latest
     permissions:
@@ -49,7 +49,7 @@ jobs:
           GORELEASER_CURRENT_TAG: ${{ github.ref_name }}
 
   docker:
-    if: github.repository != 'origadmin/-go-project-template'
+    if: github.repository != 'origadmin/go-project-template'
     name: Build and Publish Docker Image
     needs: goreleaser
     runs-on: ubuntu-latest
@@ -93,7 +93,7 @@ jobs:
           cache-to: type=gha,mode=max
 
   notify:
-    if: always() && github.repository != 'origadmin/-go-project-template'
+    if: always() && github.repository != 'origadmin/go-project-template'
     name: Notify
     needs: [goreleaser, docker]
     runs-on: ubuntu-latest

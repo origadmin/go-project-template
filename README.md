@@ -6,7 +6,7 @@ This repository contains the default community health files and GitHub Actions w
 
 ### 🛠️ GitHub Actions Workflows
 
-All workflows are located in the `.github/workflows` directory and are configured to **not** run in this template repository itself (using an `if` condition checking `github.repository != 'origadmin/-go-project-template'`). They will automatically activate when you create a new repository from this template.
+All workflows are located in the `.github/workflows` directory and are configured to **not** run in this template repository itself (using an `if` condition checking `github.repository != 'origadmin/go-project-template'`). They will automatically activate when you create a new repository from this template.
 
 - **Test (`test.yml`)** - Runs `go build` and `go test` across multiple platforms (Linux, macOS, Windows) and Go versions.
 - **Release (`release.yml`)** - Automates versioning and release creation using [GoReleaser](https://goreleaser.com/) when a new `v*` tag is pushed.

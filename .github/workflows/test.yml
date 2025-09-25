@@ -8,7 +8,7 @@ on:
 
 jobs:
   test:
-    if: github.repository != 'origadmin/-go-project-template'
+    if: github.repository != 'origadmin/go-project-template'
     name: Test on ${{ matrix.go-version }} - ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
     strategy:
@@ -46,7 +46,7 @@ jobs:
         fail_ci_if_error: false
 
   lint:
-    if: github.repository != 'origadmin/-go-project-template'
+    if: github.repository != 'origadmin/go-project-template'
     name: Lint
     runs-on: ubuntu-latest
     steps:
@@ -66,7 +66,7 @@ jobs:
         args: --timeout 10m
 
   staticcheck:
-    if: github.repository != 'origadmin/-go-project-template'
+    if: github.repository != 'origadmin/go-project-template'
     name: Static Analysis
     runs-on: ubuntu-latest
     steps:
